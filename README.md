@@ -19,6 +19,7 @@ Cyrus Consolidation Analyzer demonstrates how a recurring document-driven task c
 - [Engineering case study: problems, fixes, and lessons](docs/ENGINEERING_CASE_STUDY.md)
 - [Testing and historical fixtures](docs/TESTING.md)
 - [Security and known limitations](docs/SECURITY_AND_LIMITATIONS.md)
+- [Second domain: two-system reconciliation demo](docs/RECONCILE_DEMO.md) — sales records against warehouse records on public practice data
 
 ## Business applications
 
@@ -34,6 +35,12 @@ The reusable pattern is **collect → standardize → validate → consolidate �
 | Customer feedback analysis | Display recurring themes with evidence | Classification, privacy controls, deduplication and evaluation |
 
 These are adaptation opportunities—not implemented production integrations. No customer ROI or time-savings metric is claimed.
+
+### Second domain demonstration (December 2026)
+
+`cyrus_reconcile/` applies the same method to a business case: a sales system's order lines against a warehouse system's sold units, using a sample of Google's public theLook eCommerce practice dataset. It pairs records with two rules, refuses bad input, holds ambiguous records for a person, and produces a hashed evidence bundle and an HTML exceptions report.
+
+It is a demonstration on public practice data, not a production integration, and it shares the method with the contest pilot, not its code. Run `python -m examples.reconcile_demo`, then read [what it shows and its limits](docs/RECONCILE_DEMO.md).
 
 ## Included in this package
 

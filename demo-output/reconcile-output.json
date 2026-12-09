@@ -1,0 +1,2325 @@
+{
+  "demoOnly": true,
+  "publicPracticeData": true,
+  "storageWritten": false,
+  "bundle": {
+    "schemaVersion": "cyrus-reconcile-1",
+    "generatedAtUtc": "2026-12-09T00:45:00Z",
+    "status": "STAGED_FOR_REVIEW",
+    "sources": [
+      {
+        "role": "sales",
+        "fileName": "sales_system.csv",
+        "bytes": 7965,
+        "rows": 129,
+        "sha256": "3f9c74985d885b6cbdcf156293c008639bbdfefb7e3de1c6ee9737c93fa17330"
+      },
+      {
+        "role": "warehouse",
+        "fileName": "warehouse_system.csv",
+        "bytes": 10036,
+        "rows": 129,
+        "sha256": "37454495bf0bd6e34cb86885eda9ca7cd2582fcd6aa47a10e14c93437c052d7f"
+      }
+    ],
+    "rules": {
+      "rule1": "same unit ID and same product",
+      "rule2": "same product, sale times within the window, single candidate on both sides",
+      "windowSeconds": 300
+    },
+    "validation": {
+      "salesRows": 129,
+      "warehouseRows": 129,
+      "matchedSameUnit": 0,
+      "matchedDifferentUnit": 129,
+      "salesOnly": 0,
+      "warehouseOnly": 0,
+      "ambiguousSales": 0,
+      "ambiguousWarehouseUnits": 0
+    },
+    "unitOffsetCounts": {
+      "1": 57,
+      "2": 41,
+      "3": 31
+    },
+    "matches": [
+      {
+        "rule": 2,
+        "orderItemId": 481,
+        "warehouseUnitId": 1295
+      },
+      {
+        "rule": 2,
+        "orderItemId": 1577,
+        "warehouseUnitId": 4245
+      },
+      {
+        "rule": 2,
+        "orderItemId": 4268,
+        "warehouseUnitId": 11465
+      },
+      {
+        "rule": 2,
+        "orderItemId": 5070,
+        "warehouseUnitId": 13652
+      },
+      {
+        "rule": 2,
+        "orderItemId": 5310,
+        "warehouseUnitId": 14308
+      },
+      {
+        "rule": 2,
+        "orderItemId": 5423,
+        "warehouseUnitId": 14600
+      },
+      {
+        "rule": 2,
+        "orderItemId": 7346,
+        "warehouseUnitId": 19766
+      },
+      {
+        "rule": 2,
+        "orderItemId": 7598,
+        "warehouseUnitId": 20447
+      },
+      {
+        "rule": 2,
+        "orderItemId": 7620,
+        "warehouseUnitId": 20504
+      },
+      {
+        "rule": 2,
+        "orderItemId": 9061,
+        "warehouseUnitId": 24379
+      },
+      {
+        "rule": 2,
+        "orderItemId": 9332,
+        "warehouseUnitId": 25080
+      },
+      {
+        "rule": 2,
+        "orderItemId": 10652,
+        "warehouseUnitId": 28644
+      },
+      {
+        "rule": 2,
+        "orderItemId": 11186,
+        "warehouseUnitId": 30085
+      },
+      {
+        "rule": 2,
+        "orderItemId": 13359,
+        "warehouseUnitId": 35924
+      },
+      {
+        "rule": 2,
+        "orderItemId": 15079,
+        "warehouseUnitId": 40560
+      },
+      {
+        "rule": 2,
+        "orderItemId": 16159,
+        "warehouseUnitId": 43493
+      },
+      {
+        "rule": 2,
+        "orderItemId": 16576,
+        "warehouseUnitId": 44617
+      },
+      {
+        "rule": 2,
+        "orderItemId": 16888,
+        "warehouseUnitId": 45439
+      },
+      {
+        "rule": 2,
+        "orderItemId": 17630,
+        "warehouseUnitId": 47455
+      },
+      {
+        "rule": 2,
+        "orderItemId": 19844,
+        "warehouseUnitId": 53458
+      },
+      {
+        "rule": 2,
+        "orderItemId": 20728,
+        "warehouseUnitId": 55879
+      },
+      {
+        "rule": 2,
+        "orderItemId": 21918,
+        "warehouseUnitId": 59089
+      },
+      {
+        "rule": 2,
+        "orderItemId": 22125,
+        "warehouseUnitId": 59672
+      },
+      {
+        "rule": 2,
+        "orderItemId": 23000,
+        "warehouseUnitId": 62015
+      },
+      {
+        "rule": 2,
+        "orderItemId": 24938,
+        "warehouseUnitId": 67262
+      },
+      {
+        "rule": 2,
+        "orderItemId": 27155,
+        "warehouseUnitId": 73271
+      },
+      {
+        "rule": 2,
+        "orderItemId": 27367,
+        "warehouseUnitId": 73848
+      },
+      {
+        "rule": 2,
+        "orderItemId": 27689,
+        "warehouseUnitId": 74713
+      },
+      {
+        "rule": 2,
+        "orderItemId": 27739,
+        "warehouseUnitId": 74847
+      },
+      {
+        "rule": 2,
+        "orderItemId": 29318,
+        "warehouseUnitId": 79099
+      },
+      {
+        "rule": 2,
+        "orderItemId": 29856,
+        "warehouseUnitId": 80534
+      },
+      {
+        "rule": 2,
+        "orderItemId": 31428,
+        "warehouseUnitId": 84770
+      },
+      {
+        "rule": 2,
+        "orderItemId": 34836,
+        "warehouseUnitId": 93918
+      },
+      {
+        "rule": 2,
+        "orderItemId": 34937,
+        "warehouseUnitId": 94188
+      },
+      {
+        "rule": 2,
+        "orderItemId": 35524,
+        "warehouseUnitId": 95786
+      },
+      {
+        "rule": 2,
+        "orderItemId": 37452,
+        "warehouseUnitId": 100999
+      },
+      {
+        "rule": 2,
+        "orderItemId": 37959,
+        "warehouseUnitId": 102373
+      },
+      {
+        "rule": 2,
+        "orderItemId": 38656,
+        "warehouseUnitId": 104273
+      },
+      {
+        "rule": 2,
+        "orderItemId": 42712,
+        "warehouseUnitId": 115207
+      },
+      {
+        "rule": 2,
+        "orderItemId": 44914,
+        "warehouseUnitId": 121227
+      },
+      {
+        "rule": 2,
+        "orderItemId": 51546,
+        "warehouseUnitId": 139123
+      },
+      {
+        "rule": 2,
+        "orderItemId": 54901,
+        "warehouseUnitId": 148220
+      },
+      {
+        "rule": 2,
+        "orderItemId": 58024,
+        "warehouseUnitId": 156669
+      },
+      {
+        "rule": 2,
+        "orderItemId": 59298,
+        "warehouseUnitId": 160172
+      },
+      {
+        "rule": 2,
+        "orderItemId": 59337,
+        "warehouseUnitId": 160276
+      },
+      {
+        "rule": 2,
+        "orderItemId": 61217,
+        "warehouseUnitId": 165351
+      },
+      {
+        "rule": 2,
+        "orderItemId": 61322,
+        "warehouseUnitId": 165634
+      },
+      {
+        "rule": 2,
+        "orderItemId": 62472,
+        "warehouseUnitId": 168738
+      },
+      {
+        "rule": 2,
+        "orderItemId": 63983,
+        "warehouseUnitId": 172817
+      },
+      {
+        "rule": 2,
+        "orderItemId": 65118,
+        "warehouseUnitId": 175882
+      },
+      {
+        "rule": 2,
+        "orderItemId": 66763,
+        "warehouseUnitId": 180301
+      },
+      {
+        "rule": 2,
+        "orderItemId": 66865,
+        "warehouseUnitId": 180578
+      },
+      {
+        "rule": 2,
+        "orderItemId": 68211,
+        "warehouseUnitId": 184264
+      },
+      {
+        "rule": 2,
+        "orderItemId": 69672,
+        "warehouseUnitId": 188162
+      },
+      {
+        "rule": 2,
+        "orderItemId": 69681,
+        "warehouseUnitId": 188185
+      },
+      {
+        "rule": 2,
+        "orderItemId": 70591,
+        "warehouseUnitId": 190655
+      },
+      {
+        "rule": 2,
+        "orderItemId": 73948,
+        "warehouseUnitId": 199648
+      },
+      {
+        "rule": 2,
+        "orderItemId": 74549,
+        "warehouseUnitId": 201280
+      },
+      {
+        "rule": 2,
+        "orderItemId": 75049,
+        "warehouseUnitId": 202649
+      },
+      {
+        "rule": 2,
+        "orderItemId": 75050,
+        "warehouseUnitId": 202651
+      },
+      {
+        "rule": 2,
+        "orderItemId": 75672,
+        "warehouseUnitId": 204326
+      },
+      {
+        "rule": 2,
+        "orderItemId": 75946,
+        "warehouseUnitId": 205046
+      },
+      {
+        "rule": 2,
+        "orderItemId": 77785,
+        "warehouseUnitId": 210057
+      },
+      {
+        "rule": 2,
+        "orderItemId": 78099,
+        "warehouseUnitId": 210900
+      },
+      {
+        "rule": 2,
+        "orderItemId": 78471,
+        "warehouseUnitId": 211901
+      },
+      {
+        "rule": 2,
+        "orderItemId": 78953,
+        "warehouseUnitId": 213208
+      },
+      {
+        "rule": 2,
+        "orderItemId": 80324,
+        "warehouseUnitId": 216882
+      },
+      {
+        "rule": 2,
+        "orderItemId": 82390,
+        "warehouseUnitId": 222482
+      },
+      {
+        "rule": 2,
+        "orderItemId": 82842,
+        "warehouseUnitId": 223723
+      },
+      {
+        "rule": 2,
+        "orderItemId": 83782,
+        "warehouseUnitId": 226248
+      },
+      {
+        "rule": 2,
+        "orderItemId": 87060,
+        "warehouseUnitId": 235080
+      },
+      {
+        "rule": 2,
+        "orderItemId": 87132,
+        "warehouseUnitId": 235278
+      },
+      {
+        "rule": 2,
+        "orderItemId": 89761,
+        "warehouseUnitId": 242386
+      },
+      {
+        "rule": 2,
+        "orderItemId": 90846,
+        "warehouseUnitId": 245344
+      },
+      {
+        "rule": 2,
+        "orderItemId": 93214,
+        "warehouseUnitId": 251726
+      },
+      {
+        "rule": 2,
+        "orderItemId": 95846,
+        "warehouseUnitId": 258841
+      },
+      {
+        "rule": 2,
+        "orderItemId": 96034,
+        "warehouseUnitId": 259342
+      },
+      {
+        "rule": 2,
+        "orderItemId": 100242,
+        "warehouseUnitId": 270722
+      },
+      {
+        "rule": 2,
+        "orderItemId": 103344,
+        "warehouseUnitId": 279026
+      },
+      {
+        "rule": 2,
+        "orderItemId": 105294,
+        "warehouseUnitId": 284270
+      },
+      {
+        "rule": 2,
+        "orderItemId": 105920,
+        "warehouseUnitId": 285952
+      },
+      {
+        "rule": 2,
+        "orderItemId": 107552,
+        "warehouseUnitId": 290327
+      },
+      {
+        "rule": 2,
+        "orderItemId": 109844,
+        "warehouseUnitId": 296476
+      },
+      {
+        "rule": 2,
+        "orderItemId": 110405,
+        "warehouseUnitId": 298003
+      },
+      {
+        "rule": 2,
+        "orderItemId": 114641,
+        "warehouseUnitId": 309428
+      },
+      {
+        "rule": 2,
+        "orderItemId": 115122,
+        "warehouseUnitId": 310712
+      },
+      {
+        "rule": 2,
+        "orderItemId": 116707,
+        "warehouseUnitId": 314954
+      },
+      {
+        "rule": 2,
+        "orderItemId": 116950,
+        "warehouseUnitId": 315618
+      },
+      {
+        "rule": 2,
+        "orderItemId": 119380,
+        "warehouseUnitId": 322187
+      },
+      {
+        "rule": 2,
+        "orderItemId": 119523,
+        "warehouseUnitId": 322555
+      },
+      {
+        "rule": 2,
+        "orderItemId": 120823,
+        "warehouseUnitId": 326043
+      },
+      {
+        "rule": 2,
+        "orderItemId": 121775,
+        "warehouseUnitId": 328594
+      },
+      {
+        "rule": 2,
+        "orderItemId": 122937,
+        "warehouseUnitId": 331730
+      },
+      {
+        "rule": 2,
+        "orderItemId": 122938,
+        "warehouseUnitId": 331733
+      },
+      {
+        "rule": 2,
+        "orderItemId": 125125,
+        "warehouseUnitId": 337640
+      },
+      {
+        "rule": 2,
+        "orderItemId": 130611,
+        "warehouseUnitId": 352395
+      },
+      {
+        "rule": 2,
+        "orderItemId": 133233,
+        "warehouseUnitId": 359513
+      },
+      {
+        "rule": 2,
+        "orderItemId": 136723,
+        "warehouseUnitId": 368931
+      },
+      {
+        "rule": 2,
+        "orderItemId": 137699,
+        "warehouseUnitId": 371555
+      },
+      {
+        "rule": 2,
+        "orderItemId": 138186,
+        "warehouseUnitId": 372884
+      },
+      {
+        "rule": 2,
+        "orderItemId": 140061,
+        "warehouseUnitId": 377924
+      },
+      {
+        "rule": 2,
+        "orderItemId": 142440,
+        "warehouseUnitId": 384384
+      },
+      {
+        "rule": 2,
+        "orderItemId": 143542,
+        "warehouseUnitId": 387372
+      },
+      {
+        "rule": 2,
+        "orderItemId": 144739,
+        "warehouseUnitId": 390635
+      },
+      {
+        "rule": 2,
+        "orderItemId": 145849,
+        "warehouseUnitId": 393614
+      },
+      {
+        "rule": 2,
+        "orderItemId": 146551,
+        "warehouseUnitId": 395525
+      },
+      {
+        "rule": 2,
+        "orderItemId": 148171,
+        "warehouseUnitId": 399910
+      },
+      {
+        "rule": 2,
+        "orderItemId": 148330,
+        "warehouseUnitId": 400336
+      },
+      {
+        "rule": 2,
+        "orderItemId": 149802,
+        "warehouseUnitId": 404345
+      },
+      {
+        "rule": 2,
+        "orderItemId": 150082,
+        "warehouseUnitId": 405118
+      },
+      {
+        "rule": 2,
+        "orderItemId": 158329,
+        "warehouseUnitId": 427324
+      },
+      {
+        "rule": 2,
+        "orderItemId": 159017,
+        "warehouseUnitId": 429197
+      },
+      {
+        "rule": 2,
+        "orderItemId": 159018,
+        "warehouseUnitId": 429199
+      },
+      {
+        "rule": 2,
+        "orderItemId": 159655,
+        "warehouseUnitId": 430924
+      },
+      {
+        "rule": 2,
+        "orderItemId": 160115,
+        "warehouseUnitId": 432142
+      },
+      {
+        "rule": 2,
+        "orderItemId": 162111,
+        "warehouseUnitId": 437527
+      },
+      {
+        "rule": 2,
+        "orderItemId": 164040,
+        "warehouseUnitId": 442723
+      },
+      {
+        "rule": 2,
+        "orderItemId": 165618,
+        "warehouseUnitId": 447016
+      },
+      {
+        "rule": 2,
+        "orderItemId": 170082,
+        "warehouseUnitId": 459028
+      },
+      {
+        "rule": 2,
+        "orderItemId": 172922,
+        "warehouseUnitId": 466647
+      },
+      {
+        "rule": 2,
+        "orderItemId": 173131,
+        "warehouseUnitId": 467206
+      },
+      {
+        "rule": 2,
+        "orderItemId": 177967,
+        "warehouseUnitId": 480221
+      },
+      {
+        "rule": 2,
+        "orderItemId": 178620,
+        "warehouseUnitId": 481967
+      },
+      {
+        "rule": 2,
+        "orderItemId": 178633,
+        "warehouseUnitId": 482001
+      },
+      {
+        "rule": 2,
+        "orderItemId": 179464,
+        "warehouseUnitId": 484229
+      },
+      {
+        "rule": 2,
+        "orderItemId": 179511,
+        "warehouseUnitId": 484358
+      },
+      {
+        "rule": 2,
+        "orderItemId": 179763,
+        "warehouseUnitId": 485020
+      },
+      {
+        "rule": 2,
+        "orderItemId": 180356,
+        "warehouseUnitId": 486640
+      },
+      {
+        "rule": 2,
+        "orderItemId": 181528,
+        "warehouseUnitId": 489806
+      }
+    ],
+    "exceptions": [
+      {
+        "type": "UNIT_MISMATCH",
+        "orderItemId": 481,
+        "productId": 4169,
+        "category": "Jumpsuits & Rompers",
+        "salesUnitId": 1296,
+        "warehouseUnitId": 1295,
+        "unitOffset": 1,
+        "timeGapSeconds": 0,
+        "orderedAt": "2026-11-01T04:07:30Z",
+        "status": "Shipped"
+      },
+      {
+        "type": "UNIT_MISMATCH",
+        "orderItemId": 1577,
+        "productId": 18460,
+        "category": "Active",
+        "salesUnitId": 4247,
+        "warehouseUnitId": 4245,
+        "unitOffset": 2,
+        "timeGapSeconds": 0,
+        "orderedAt": "2026-11-02T02:47:36Z",
+        "status": "Complete"
+      },
+      {
+        "type": "UNIT_MISMATCH",
+        "orderItemId": 4268,
+        "productId": 1419,
+        "category": "Sweaters",
+        "salesUnitId": 11466,
+        "warehouseUnitId": 11465,
+        "unitOffset": 1,
+        "timeGapSeconds": 0,
+        "orderedAt": "2026-11-03T17:25:45Z",
+        "status": "Processing"
+      },
+      {
+        "type": "UNIT_MISMATCH",
+        "orderItemId": 5070,
+        "productId": 28537,
+        "category": "Accessories",
+        "salesUnitId": 13655,
+        "warehouseUnitId": 13652,
+        "unitOffset": 3,
+        "timeGapSeconds": 0,
+        "orderedAt": "2026-11-03T05:06:51Z",
+        "status": "Complete"
+      },
+      {
+        "type": "UNIT_MISMATCH",
+        "orderItemId": 5310,
+        "productId": 13546,
+        "category": "Swim",
+        "salesUnitId": 14311,
+        "warehouseUnitId": 14308,
+        "unitOffset": 3,
+        "timeGapSeconds": 0,
+        "orderedAt": "2026-11-02T12:09:57Z",
+        "status": "Complete"
+      },
+      {
+        "type": "UNIT_MISMATCH",
+        "orderItemId": 5423,
+        "productId": 19136,
+        "category": "Sweaters",
+        "salesUnitId": 14602,
+        "warehouseUnitId": 14600,
+        "unitOffset": 2,
+        "timeGapSeconds": 0,
+        "orderedAt": "2026-11-03T08:45:27Z",
+        "status": "Shipped"
+      },
+      {
+        "type": "UNIT_MISMATCH",
+        "orderItemId": 7346,
+        "productId": 21550,
+        "category": "Jeans",
+        "salesUnitId": 19768,
+        "warehouseUnitId": 19766,
+        "unitOffset": 2,
+        "timeGapSeconds": 0,
+        "orderedAt": "2026-11-01T12:57:30Z",
+        "status": "Shipped"
+      },
+      {
+        "type": "UNIT_MISMATCH",
+        "orderItemId": 7598,
+        "productId": 68,
+        "category": "Tops & Tees",
+        "salesUnitId": 20449,
+        "warehouseUnitId": 20447,
+        "unitOffset": 2,
+        "timeGapSeconds": 0,
+        "orderedAt": "2026-11-01T08:05:57Z",
+        "status": "Shipped"
+      },
+      {
+        "type": "UNIT_MISMATCH",
+        "orderItemId": 7620,
+        "productId": 8562,
+        "category": "Outerwear & Coats",
+        "salesUnitId": 20505,
+        "warehouseUnitId": 20504,
+        "unitOffset": 1,
+        "timeGapSeconds": 0,
+        "orderedAt": "2026-11-03T19:43:25Z",
+        "status": "Shipped"
+      },
+      {
+        "type": "UNIT_MISMATCH",
+        "orderItemId": 9061,
+        "productId": 8194,
+        "category": "Suits",
+        "salesUnitId": 24380,
+        "warehouseUnitId": 24379,
+        "unitOffset": 1,
+        "timeGapSeconds": 0,
+        "orderedAt": "2026-11-04T17:45:21Z",
+        "status": "Complete"
+      },
+      {
+        "type": "UNIT_MISMATCH",
+        "orderItemId": 9332,
+        "productId": 17304,
+        "category": "Fashion Hoodies & Sweatshirts",
+        "salesUnitId": 25081,
+        "warehouseUnitId": 25080,
+        "unitOffset": 1,
+        "timeGapSeconds": 0,
+        "orderedAt": "2026-11-02T02:29:17Z",
+        "status": "Complete"
+      },
+      {
+        "type": "UNIT_MISMATCH",
+        "orderItemId": 10652,
+        "productId": 25557,
+        "category": "Underwear",
+        "salesUnitId": 28647,
+        "warehouseUnitId": 28644,
+        "unitOffset": 3,
+        "timeGapSeconds": 0,
+        "orderedAt": "2026-11-02T04:25:31Z",
+        "status": "Cancelled"
+      },
+      {
+        "type": "UNIT_MISMATCH",
+        "orderItemId": 11186,
+        "productId": 25228,
+        "category": "Socks",
+        "salesUnitId": 30086,
+        "warehouseUnitId": 30085,
+        "unitOffset": 1,
+        "timeGapSeconds": 0,
+        "orderedAt": "2026-11-04T01:32:28Z",
+        "status": "Cancelled"
+      },
+      {
+        "type": "UNIT_MISMATCH",
+        "orderItemId": 13359,
+        "productId": 12524,
+        "category": "Intimates",
+        "salesUnitId": 35927,
+        "warehouseUnitId": 35924,
+        "unitOffset": 3,
+        "timeGapSeconds": 0,
+        "orderedAt": "2026-11-03T23:29:45Z",
+        "status": "Processing"
+      },
+      {
+        "type": "UNIT_MISMATCH",
+        "orderItemId": 15079,
+        "productId": 27976,
+        "category": "Swim",
+        "salesUnitId": 40561,
+        "warehouseUnitId": 40560,
+        "unitOffset": 1,
+        "timeGapSeconds": 0,
+        "orderedAt": "2026-11-04T01:51:26Z",
+        "status": "Shipped"
+      },
+      {
+        "type": "UNIT_MISMATCH",
+        "orderItemId": 16159,
+        "productId": 29105,
+        "category": "Accessories",
+        "salesUnitId": 43495,
+        "warehouseUnitId": 43493,
+        "unitOffset": 2,
+        "timeGapSeconds": 0,
+        "orderedAt": "2026-11-03T13:22:35Z",
+        "status": "Complete"
+      },
+      {
+        "type": "UNIT_MISMATCH",
+        "orderItemId": 16576,
+        "productId": 18183,
+        "category": "Active",
+        "salesUnitId": 44619,
+        "warehouseUnitId": 44617,
+        "unitOffset": 2,
+        "timeGapSeconds": 0,
+        "orderedAt": "2026-11-03T20:46:18Z",
+        "status": "Complete"
+      },
+      {
+        "type": "UNIT_MISMATCH",
+        "orderItemId": 16888,
+        "productId": 8111,
+        "category": "Suits",
+        "salesUnitId": 45440,
+        "warehouseUnitId": 45439,
+        "unitOffset": 1,
+        "timeGapSeconds": 0,
+        "orderedAt": "2026-11-01T12:18:45Z",
+        "status": "Complete"
+      },
+      {
+        "type": "UNIT_MISMATCH",
+        "orderItemId": 17630,
+        "productId": 23946,
+        "category": "Outerwear & Coats",
+        "salesUnitId": 47456,
+        "warehouseUnitId": 47455,
+        "unitOffset": 1,
+        "timeGapSeconds": 0,
+        "orderedAt": "2026-11-04T11:41:55Z",
+        "status": "Shipped"
+      },
+      {
+        "type": "UNIT_MISMATCH",
+        "orderItemId": 19844,
+        "productId": 16647,
+        "category": "Tops & Tees",
+        "salesUnitId": 53461,
+        "warehouseUnitId": 53458,
+        "unitOffset": 3,
+        "timeGapSeconds": 0,
+        "orderedAt": "2026-11-03T04:27:07Z",
+        "status": "Complete"
+      },
+      {
+        "type": "UNIT_MISMATCH",
+        "orderItemId": 20728,
+        "productId": 15600,
+        "category": "Plus",
+        "salesUnitId": 55881,
+        "warehouseUnitId": 55879,
+        "unitOffset": 2,
+        "timeGapSeconds": 0,
+        "orderedAt": "2026-11-02T12:59:49Z",
+        "status": "Shipped"
+      },
+      {
+        "type": "UNIT_MISMATCH",
+        "orderItemId": 21918,
+        "productId": 23276,
+        "category": "Shorts",
+        "salesUnitId": 59092,
+        "warehouseUnitId": 59089,
+        "unitOffset": 3,
+        "timeGapSeconds": 0,
+        "orderedAt": "2026-11-01T08:10:37Z",
+        "status": "Returned"
+      },
+      {
+        "type": "UNIT_MISMATCH",
+        "orderItemId": 22125,
+        "productId": 25493,
+        "category": "Underwear",
+        "salesUnitId": 59675,
+        "warehouseUnitId": 59672,
+        "unitOffset": 3,
+        "timeGapSeconds": 0,
+        "orderedAt": "2026-11-01T11:21:51Z",
+        "status": "Cancelled"
+      },
+      {
+        "type": "UNIT_MISMATCH",
+        "orderItemId": 23000,
+        "productId": 834,
+        "category": "Sweaters",
+        "salesUnitId": 62016,
+        "warehouseUnitId": 62015,
+        "unitOffset": 1,
+        "timeGapSeconds": 0,
+        "orderedAt": "2026-11-02T23:45:38Z",
+        "status": "Processing"
+      },
+      {
+        "type": "UNIT_MISMATCH",
+        "orderItemId": 24938,
+        "productId": 9869,
+        "category": "Sleep & Lounge",
+        "salesUnitId": 67264,
+        "warehouseUnitId": 67262,
+        "unitOffset": 2,
+        "timeGapSeconds": 0,
+        "orderedAt": "2026-11-04T16:50:03Z",
+        "status": "Shipped"
+      },
+      {
+        "type": "UNIT_MISMATCH",
+        "orderItemId": 27155,
+        "productId": 13772,
+        "category": "Accessories",
+        "salesUnitId": 73274,
+        "warehouseUnitId": 73271,
+        "unitOffset": 3,
+        "timeGapSeconds": 0,
+        "orderedAt": "2026-11-01T08:57:22Z",
+        "status": "Shipped"
+      },
+      {
+        "type": "UNIT_MISMATCH",
+        "orderItemId": 27367,
+        "productId": 18459,
+        "category": "Active",
+        "salesUnitId": 73850,
+        "warehouseUnitId": 73848,
+        "unitOffset": 2,
+        "timeGapSeconds": 0,
+        "orderedAt": "2026-11-02T15:28:26Z",
+        "status": "Shipped"
+      },
+      {
+        "type": "UNIT_MISMATCH",
+        "orderItemId": 27689,
+        "productId": 25603,
+        "category": "Underwear",
+        "salesUnitId": 74715,
+        "warehouseUnitId": 74713,
+        "unitOffset": 2,
+        "timeGapSeconds": 0,
+        "orderedAt": "2026-11-01T18:15:04Z",
+        "status": "Processing"
+      },
+      {
+        "type": "UNIT_MISMATCH",
+        "orderItemId": 27739,
+        "productId": 27946,
+        "category": "Swim",
+        "salesUnitId": 74849,
+        "warehouseUnitId": 74847,
+        "unitOffset": 2,
+        "timeGapSeconds": 0,
+        "orderedAt": "2026-11-01T12:27:16Z",
+        "status": "Shipped"
+      },
+      {
+        "type": "UNIT_MISMATCH",
+        "orderItemId": 29318,
+        "productId": 16686,
+        "category": "Tops & Tees",
+        "salesUnitId": 79100,
+        "warehouseUnitId": 79099,
+        "unitOffset": 1,
+        "timeGapSeconds": 0,
+        "orderedAt": "2026-11-01T05:02:27Z",
+        "status": "Complete"
+      },
+      {
+        "type": "UNIT_MISMATCH",
+        "orderItemId": 29856,
+        "productId": 6717,
+        "category": "Shorts",
+        "salesUnitId": 80535,
+        "warehouseUnitId": 80534,
+        "unitOffset": 1,
+        "timeGapSeconds": 0,
+        "orderedAt": "2026-11-02T18:40:01Z",
+        "status": "Processing"
+      },
+      {
+        "type": "UNIT_MISMATCH",
+        "orderItemId": 31428,
+        "productId": 28761,
+        "category": "Accessories",
+        "salesUnitId": 84771,
+        "warehouseUnitId": 84770,
+        "unitOffset": 1,
+        "timeGapSeconds": 0,
+        "orderedAt": "2026-11-03T21:06:13Z",
+        "status": "Complete"
+      },
+      {
+        "type": "UNIT_MISMATCH",
+        "orderItemId": 34836,
+        "productId": 17860,
+        "category": "Fashion Hoodies & Sweatshirts",
+        "salesUnitId": 93921,
+        "warehouseUnitId": 93918,
+        "unitOffset": 3,
+        "timeGapSeconds": 0,
+        "orderedAt": "2026-11-02T06:25:26Z",
+        "status": "Complete"
+      },
+      {
+        "type": "UNIT_MISMATCH",
+        "orderItemId": 34937,
+        "productId": 8388,
+        "category": "Outerwear & Coats",
+        "salesUnitId": 94189,
+        "warehouseUnitId": 94188,
+        "unitOffset": 1,
+        "timeGapSeconds": 0,
+        "orderedAt": "2026-11-01T18:31:13Z",
+        "status": "Returned"
+      },
+      {
+        "type": "UNIT_MISMATCH",
+        "orderItemId": 35524,
+        "productId": 13350,
+        "category": "Swim",
+        "salesUnitId": 95787,
+        "warehouseUnitId": 95786,
+        "unitOffset": 1,
+        "timeGapSeconds": 0,
+        "orderedAt": "2026-11-02T01:34:02Z",
+        "status": "Complete"
+      },
+      {
+        "type": "UNIT_MISMATCH",
+        "orderItemId": 37452,
+        "productId": 21343,
+        "category": "Jeans",
+        "salesUnitId": 101000,
+        "warehouseUnitId": 100999,
+        "unitOffset": 1,
+        "timeGapSeconds": 0,
+        "orderedAt": "2026-11-03T02:23:38Z",
+        "status": "Cancelled"
+      },
+      {
+        "type": "UNIT_MISMATCH",
+        "orderItemId": 37959,
+        "productId": 23523,
+        "category": "Shorts",
+        "salesUnitId": 102374,
+        "warehouseUnitId": 102373,
+        "unitOffset": 1,
+        "timeGapSeconds": 0,
+        "orderedAt": "2026-11-01T04:43:45Z",
+        "status": "Shipped"
+      },
+      {
+        "type": "UNIT_MISMATCH",
+        "orderItemId": 38656,
+        "productId": 9322,
+        "category": "Socks & Hosiery",
+        "salesUnitId": 104276,
+        "warehouseUnitId": 104273,
+        "unitOffset": 3,
+        "timeGapSeconds": 0,
+        "orderedAt": "2026-11-01T06:16:16Z",
+        "status": "Cancelled"
+      },
+      {
+        "type": "UNIT_MISMATCH",
+        "orderItemId": 42712,
+        "productId": 1649,
+        "category": "Fashion Hoodies & Sweatshirts",
+        "salesUnitId": 115210,
+        "warehouseUnitId": 115207,
+        "unitOffset": 3,
+        "timeGapSeconds": 0,
+        "orderedAt": "2026-11-01T04:23:22Z",
+        "status": "Complete"
+      },
+      {
+        "type": "UNIT_MISMATCH",
+        "orderItemId": 44914,
+        "productId": 6133,
+        "category": "Leggings",
+        "salesUnitId": 121228,
+        "warehouseUnitId": 121227,
+        "unitOffset": 1,
+        "timeGapSeconds": 0,
+        "orderedAt": "2026-11-01T03:14:02Z",
+        "status": "Returned"
+      },
+      {
+        "type": "UNIT_MISMATCH",
+        "orderItemId": 51546,
+        "productId": 7357,
+        "category": "Skirts",
+        "salesUnitId": 139124,
+        "warehouseUnitId": 139123,
+        "unitOffset": 1,
+        "timeGapSeconds": 0,
+        "orderedAt": "2026-11-02T17:31:44Z",
+        "status": "Cancelled"
+      },
+      {
+        "type": "UNIT_MISMATCH",
+        "orderItemId": 54901,
+        "productId": 3135,
+        "category": "Dresses",
+        "salesUnitId": 148221,
+        "warehouseUnitId": 148220,
+        "unitOffset": 1,
+        "timeGapSeconds": 0,
+        "orderedAt": "2026-11-02T12:13:18Z",
+        "status": "Processing"
+      },
+      {
+        "type": "UNIT_MISMATCH",
+        "orderItemId": 58024,
+        "productId": 26410,
+        "category": "Underwear",
+        "salesUnitId": 156670,
+        "warehouseUnitId": 156669,
+        "unitOffset": 1,
+        "timeGapSeconds": 0,
+        "orderedAt": "2026-11-03T05:39:08Z",
+        "status": "Shipped"
+      },
+      {
+        "type": "UNIT_MISMATCH",
+        "orderItemId": 59298,
+        "productId": 22858,
+        "category": "Shorts",
+        "salesUnitId": 160173,
+        "warehouseUnitId": 160172,
+        "unitOffset": 1,
+        "timeGapSeconds": 0,
+        "orderedAt": "2026-11-04T07:52:09Z",
+        "status": "Complete"
+      },
+      {
+        "type": "UNIT_MISMATCH",
+        "orderItemId": 59337,
+        "productId": 27168,
+        "category": "Sleep & Lounge",
+        "salesUnitId": 160278,
+        "warehouseUnitId": 160276,
+        "unitOffset": 2,
+        "timeGapSeconds": 0,
+        "orderedAt": "2026-11-01T18:09:56Z",
+        "status": "Processing"
+      },
+      {
+        "type": "UNIT_MISMATCH",
+        "orderItemId": 61217,
+        "productId": 10755,
+        "category": "Intimates",
+        "salesUnitId": 165352,
+        "warehouseUnitId": 165351,
+        "unitOffset": 1,
+        "timeGapSeconds": 0,
+        "orderedAt": "2026-11-04T19:44:21Z",
+        "status": "Shipped"
+      },
+      {
+        "type": "UNIT_MISMATCH",
+        "orderItemId": 61322,
+        "productId": 25268,
+        "category": "Socks",
+        "salesUnitId": 165635,
+        "warehouseUnitId": 165634,
+        "unitOffset": 1,
+        "timeGapSeconds": 0,
+        "orderedAt": "2026-11-02T17:58:17Z",
+        "status": "Complete"
+      },
+      {
+        "type": "UNIT_MISMATCH",
+        "orderItemId": 62472,
+        "productId": 16903,
+        "category": "Tops & Tees",
+        "salesUnitId": 168739,
+        "warehouseUnitId": 168738,
+        "unitOffset": 1,
+        "timeGapSeconds": 0,
+        "orderedAt": "2026-11-01T19:17:53Z",
+        "status": "Complete"
+      },
+      {
+        "type": "UNIT_MISMATCH",
+        "orderItemId": 63983,
+        "productId": 6367,
+        "category": "Shorts",
+        "salesUnitId": 172818,
+        "warehouseUnitId": 172817,
+        "unitOffset": 1,
+        "timeGapSeconds": 0,
+        "orderedAt": "2026-11-03T02:21:03Z",
+        "status": "Shipped"
+      },
+      {
+        "type": "UNIT_MISMATCH",
+        "orderItemId": 65118,
+        "productId": 28476,
+        "category": "Accessories",
+        "salesUnitId": 175883,
+        "warehouseUnitId": 175882,
+        "unitOffset": 1,
+        "timeGapSeconds": 0,
+        "orderedAt": "2026-11-01T00:34:15Z",
+        "status": "Processing"
+      },
+      {
+        "type": "UNIT_MISMATCH",
+        "orderItemId": 66763,
+        "productId": 18828,
+        "category": "Sweaters",
+        "salesUnitId": 180304,
+        "warehouseUnitId": 180301,
+        "unitOffset": 3,
+        "timeGapSeconds": 0,
+        "orderedAt": "2026-11-01T23:29:36Z",
+        "status": "Shipped"
+      },
+      {
+        "type": "UNIT_MISMATCH",
+        "orderItemId": 66865,
+        "productId": 20340,
+        "category": "Suits & Sport Coats",
+        "salesUnitId": 180579,
+        "warehouseUnitId": 180578,
+        "unitOffset": 1,
+        "timeGapSeconds": 0,
+        "orderedAt": "2026-11-02T19:10:20Z",
+        "status": "Cancelled"
+      },
+      {
+        "type": "UNIT_MISMATCH",
+        "orderItemId": 68211,
+        "productId": 10789,
+        "category": "Intimates",
+        "salesUnitId": 184267,
+        "warehouseUnitId": 184264,
+        "unitOffset": 3,
+        "timeGapSeconds": 0,
+        "orderedAt": "2026-11-01T14:29:46Z",
+        "status": "Returned"
+      },
+      {
+        "type": "UNIT_MISMATCH",
+        "orderItemId": 69672,
+        "productId": 19982,
+        "category": "Suits & Sport Coats",
+        "salesUnitId": 188165,
+        "warehouseUnitId": 188162,
+        "unitOffset": 3,
+        "timeGapSeconds": 0,
+        "orderedAt": "2026-11-03T00:27:27Z",
+        "status": "Shipped"
+      },
+      {
+        "type": "UNIT_MISMATCH",
+        "orderItemId": 69681,
+        "productId": 15908,
+        "category": "Plus",
+        "salesUnitId": 188186,
+        "warehouseUnitId": 188185,
+        "unitOffset": 1,
+        "timeGapSeconds": 0,
+        "orderedAt": "2026-11-03T01:26:08Z",
+        "status": "Processing"
+      },
+      {
+        "type": "UNIT_MISMATCH",
+        "orderItemId": 70591,
+        "productId": 14043,
+        "category": "Accessories",
+        "salesUnitId": 190658,
+        "warehouseUnitId": 190655,
+        "unitOffset": 3,
+        "timeGapSeconds": 0,
+        "orderedAt": "2026-11-01T14:20:22Z",
+        "status": "Returned"
+      },
+      {
+        "type": "UNIT_MISMATCH",
+        "orderItemId": 73948,
+        "productId": 3009,
+        "category": "Active",
+        "salesUnitId": 199650,
+        "warehouseUnitId": 199648,
+        "unitOffset": 2,
+        "timeGapSeconds": 0,
+        "orderedAt": "2026-11-01T18:53:53Z",
+        "status": "Complete"
+      },
+      {
+        "type": "UNIT_MISMATCH",
+        "orderItemId": 74549,
+        "productId": 9667,
+        "category": "Sleep & Lounge",
+        "salesUnitId": 201283,
+        "warehouseUnitId": 201280,
+        "unitOffset": 3,
+        "timeGapSeconds": 0,
+        "orderedAt": "2026-11-03T05:03:51Z",
+        "status": "Processing"
+      },
+      {
+        "type": "UNIT_MISMATCH",
+        "orderItemId": 75049,
+        "productId": 24007,
+        "category": "Outerwear & Coats",
+        "salesUnitId": 202650,
+        "warehouseUnitId": 202649,
+        "unitOffset": 1,
+        "timeGapSeconds": 0,
+        "orderedAt": "2026-11-03T22:34:36Z",
+        "status": "Processing"
+      },
+      {
+        "type": "UNIT_MISMATCH",
+        "orderItemId": 75050,
+        "productId": 25612,
+        "category": "Underwear",
+        "salesUnitId": 202652,
+        "warehouseUnitId": 202651,
+        "unitOffset": 1,
+        "timeGapSeconds": 0,
+        "orderedAt": "2026-11-01T20:05:49Z",
+        "status": "Processing"
+      },
+      {
+        "type": "UNIT_MISMATCH",
+        "orderItemId": 75672,
+        "productId": 25193,
+        "category": "Socks",
+        "salesUnitId": 204328,
+        "warehouseUnitId": 204326,
+        "unitOffset": 2,
+        "timeGapSeconds": 0,
+        "orderedAt": "2026-11-04T20:52:38Z",
+        "status": "Shipped"
+      },
+      {
+        "type": "UNIT_MISMATCH",
+        "orderItemId": 75946,
+        "productId": 27883,
+        "category": "Swim",
+        "salesUnitId": 205047,
+        "warehouseUnitId": 205046,
+        "unitOffset": 1,
+        "timeGapSeconds": 0,
+        "orderedAt": "2026-11-02T01:32:26Z",
+        "status": "Shipped"
+      },
+      {
+        "type": "UNIT_MISMATCH",
+        "orderItemId": 77785,
+        "productId": 26512,
+        "category": "Sleep & Lounge",
+        "salesUnitId": 210060,
+        "warehouseUnitId": 210057,
+        "unitOffset": 3,
+        "timeGapSeconds": 0,
+        "orderedAt": "2026-11-03T01:36:47Z",
+        "status": "Shipped"
+      },
+      {
+        "type": "UNIT_MISMATCH",
+        "orderItemId": 78099,
+        "productId": 23068,
+        "category": "Shorts",
+        "salesUnitId": 210902,
+        "warehouseUnitId": 210900,
+        "unitOffset": 2,
+        "timeGapSeconds": 0,
+        "orderedAt": "2026-11-01T02:47:14Z",
+        "status": "Cancelled"
+      },
+      {
+        "type": "UNIT_MISMATCH",
+        "orderItemId": 78471,
+        "productId": 20120,
+        "category": "Suits & Sport Coats",
+        "salesUnitId": 211903,
+        "warehouseUnitId": 211901,
+        "unitOffset": 2,
+        "timeGapSeconds": 0,
+        "orderedAt": "2026-11-03T20:50:53Z",
+        "status": "Processing"
+      },
+      {
+        "type": "UNIT_MISMATCH",
+        "orderItemId": 78953,
+        "productId": 487,
+        "category": "Tops & Tees",
+        "salesUnitId": 213209,
+        "warehouseUnitId": 213208,
+        "unitOffset": 1,
+        "timeGapSeconds": 0,
+        "orderedAt": "2026-11-04T10:07:50Z",
+        "status": "Processing"
+      },
+      {
+        "type": "UNIT_MISMATCH",
+        "orderItemId": 80324,
+        "productId": 7429,
+        "category": "Skirts",
+        "salesUnitId": 216884,
+        "warehouseUnitId": 216882,
+        "unitOffset": 2,
+        "timeGapSeconds": 0,
+        "orderedAt": "2026-11-03T10:39:26Z",
+        "status": "Shipped"
+      },
+      {
+        "type": "UNIT_MISMATCH",
+        "orderItemId": 82390,
+        "productId": 18505,
+        "category": "Active",
+        "salesUnitId": 222483,
+        "warehouseUnitId": 222482,
+        "unitOffset": 1,
+        "timeGapSeconds": 0,
+        "orderedAt": "2026-11-02T09:49:25Z",
+        "status": "Cancelled"
+      },
+      {
+        "type": "UNIT_MISMATCH",
+        "orderItemId": 82842,
+        "productId": 14122,
+        "category": "Accessories",
+        "salesUnitId": 223724,
+        "warehouseUnitId": 223723,
+        "unitOffset": 1,
+        "timeGapSeconds": 0,
+        "orderedAt": "2026-11-03T12:58:57Z",
+        "status": "Shipped"
+      },
+      {
+        "type": "UNIT_MISMATCH",
+        "orderItemId": 83782,
+        "productId": 24166,
+        "category": "Outerwear & Coats",
+        "salesUnitId": 226249,
+        "warehouseUnitId": 226248,
+        "unitOffset": 1,
+        "timeGapSeconds": 0,
+        "orderedAt": "2026-11-02T16:13:18Z",
+        "status": "Processing"
+      },
+      {
+        "type": "UNIT_MISMATCH",
+        "orderItemId": 87060,
+        "productId": 16609,
+        "category": "Tops & Tees",
+        "salesUnitId": 235083,
+        "warehouseUnitId": 235080,
+        "unitOffset": 3,
+        "timeGapSeconds": 0,
+        "orderedAt": "2026-11-02T01:16:57Z",
+        "status": "Returned"
+      },
+      {
+        "type": "UNIT_MISMATCH",
+        "orderItemId": 87132,
+        "productId": 3365,
+        "category": "Dresses",
+        "salesUnitId": 235280,
+        "warehouseUnitId": 235278,
+        "unitOffset": 2,
+        "timeGapSeconds": 0,
+        "orderedAt": "2026-11-02T18:16:55Z",
+        "status": "Shipped"
+      },
+      {
+        "type": "UNIT_MISMATCH",
+        "orderItemId": 89761,
+        "productId": 11128,
+        "category": "Intimates",
+        "salesUnitId": 242389,
+        "warehouseUnitId": 242386,
+        "unitOffset": 3,
+        "timeGapSeconds": 0,
+        "orderedAt": "2026-11-01T05:45:08Z",
+        "status": "Shipped"
+      },
+      {
+        "type": "UNIT_MISMATCH",
+        "orderItemId": 90846,
+        "productId": 22756,
+        "category": "Shorts",
+        "salesUnitId": 245345,
+        "warehouseUnitId": 245344,
+        "unitOffset": 1,
+        "timeGapSeconds": 0,
+        "orderedAt": "2026-11-02T16:03:04Z",
+        "status": "Processing"
+      },
+      {
+        "type": "UNIT_MISMATCH",
+        "orderItemId": 93214,
+        "productId": 26378,
+        "category": "Underwear",
+        "salesUnitId": 251729,
+        "warehouseUnitId": 251726,
+        "unitOffset": 3,
+        "timeGapSeconds": 0,
+        "orderedAt": "2026-11-01T20:31:33Z",
+        "status": "Processing"
+      },
+      {
+        "type": "UNIT_MISMATCH",
+        "orderItemId": 95846,
+        "productId": 12114,
+        "category": "Intimates",
+        "salesUnitId": 258842,
+        "warehouseUnitId": 258841,
+        "unitOffset": 1,
+        "timeGapSeconds": 0,
+        "orderedAt": "2026-11-03T05:35:44Z",
+        "status": "Shipped"
+      },
+      {
+        "type": "UNIT_MISMATCH",
+        "orderItemId": 96034,
+        "productId": 4038,
+        "category": "Dresses",
+        "salesUnitId": 259344,
+        "warehouseUnitId": 259342,
+        "unitOffset": 2,
+        "timeGapSeconds": 0,
+        "orderedAt": "2026-11-03T13:01:26Z",
+        "status": "Shipped"
+      },
+      {
+        "type": "UNIT_MISMATCH",
+        "orderItemId": 100242,
+        "productId": 1844,
+        "category": "Fashion Hoodies & Sweatshirts",
+        "salesUnitId": 270725,
+        "warehouseUnitId": 270722,
+        "unitOffset": 3,
+        "timeGapSeconds": 0,
+        "orderedAt": "2026-11-02T17:02:43Z",
+        "status": "Shipped"
+      },
+      {
+        "type": "UNIT_MISMATCH",
+        "orderItemId": 103344,
+        "productId": 28640,
+        "category": "Accessories",
+        "salesUnitId": 279028,
+        "warehouseUnitId": 279026,
+        "unitOffset": 2,
+        "timeGapSeconds": 0,
+        "orderedAt": "2026-11-02T17:25:34Z",
+        "status": "Processing"
+      },
+      {
+        "type": "UNIT_MISMATCH",
+        "orderItemId": 105294,
+        "productId": 8197,
+        "category": "Suits",
+        "salesUnitId": 284271,
+        "warehouseUnitId": 284270,
+        "unitOffset": 1,
+        "timeGapSeconds": 0,
+        "orderedAt": "2026-11-01T18:43:26Z",
+        "status": "Complete"
+      },
+      {
+        "type": "UNIT_MISMATCH",
+        "orderItemId": 105920,
+        "productId": 22816,
+        "category": "Shorts",
+        "salesUnitId": 285954,
+        "warehouseUnitId": 285952,
+        "unitOffset": 2,
+        "timeGapSeconds": 0,
+        "orderedAt": "2026-11-02T14:08:24Z",
+        "status": "Returned"
+      },
+      {
+        "type": "UNIT_MISMATCH",
+        "orderItemId": 107552,
+        "productId": 8155,
+        "category": "Suits",
+        "salesUnitId": 290328,
+        "warehouseUnitId": 290327,
+        "unitOffset": 1,
+        "timeGapSeconds": 0,
+        "orderedAt": "2026-11-02T16:56:34Z",
+        "status": "Processing"
+      },
+      {
+        "type": "UNIT_MISMATCH",
+        "orderItemId": 109844,
+        "productId": 3351,
+        "category": "Dresses",
+        "salesUnitId": 296479,
+        "warehouseUnitId": 296476,
+        "unitOffset": 3,
+        "timeGapSeconds": 0,
+        "orderedAt": "2026-11-04T07:22:44Z",
+        "status": "Complete"
+      },
+      {
+        "type": "UNIT_MISMATCH",
+        "orderItemId": 110405,
+        "productId": 16865,
+        "category": "Tops & Tees",
+        "salesUnitId": 298004,
+        "warehouseUnitId": 298003,
+        "unitOffset": 1,
+        "timeGapSeconds": 0,
+        "orderedAt": "2026-11-04T20:37:53Z",
+        "status": "Returned"
+      },
+      {
+        "type": "UNIT_MISMATCH",
+        "orderItemId": 114641,
+        "productId": 13056,
+        "category": "Swim",
+        "salesUnitId": 309429,
+        "warehouseUnitId": 309428,
+        "unitOffset": 1,
+        "timeGapSeconds": 0,
+        "orderedAt": "2026-11-02T01:36:28Z",
+        "status": "Shipped"
+      },
+      {
+        "type": "UNIT_MISMATCH",
+        "orderItemId": 115122,
+        "productId": 20652,
+        "category": "Jeans",
+        "salesUnitId": 310714,
+        "warehouseUnitId": 310712,
+        "unitOffset": 2,
+        "timeGapSeconds": 0,
+        "orderedAt": "2026-11-03T12:11:46Z",
+        "status": "Returned"
+      },
+      {
+        "type": "UNIT_MISMATCH",
+        "orderItemId": 116707,
+        "productId": 18802,
+        "category": "Sweaters",
+        "salesUnitId": 314955,
+        "warehouseUnitId": 314954,
+        "unitOffset": 1,
+        "timeGapSeconds": 0,
+        "orderedAt": "2026-11-04T01:57:00Z",
+        "status": "Complete"
+      },
+      {
+        "type": "UNIT_MISMATCH",
+        "orderItemId": 116950,
+        "productId": 26190,
+        "category": "Underwear",
+        "salesUnitId": 315619,
+        "warehouseUnitId": 315618,
+        "unitOffset": 1,
+        "timeGapSeconds": 0,
+        "orderedAt": "2026-11-01T01:11:27Z",
+        "status": "Cancelled"
+      },
+      {
+        "type": "UNIT_MISMATCH",
+        "orderItemId": 119380,
+        "productId": 26410,
+        "category": "Underwear",
+        "salesUnitId": 322189,
+        "warehouseUnitId": 322187,
+        "unitOffset": 2,
+        "timeGapSeconds": 0,
+        "orderedAt": "2026-11-02T15:42:23Z",
+        "status": "Complete"
+      },
+      {
+        "type": "UNIT_MISMATCH",
+        "orderItemId": 119523,
+        "productId": 23042,
+        "category": "Shorts",
+        "salesUnitId": 322557,
+        "warehouseUnitId": 322555,
+        "unitOffset": 2,
+        "timeGapSeconds": 0,
+        "orderedAt": "2026-11-01T17:40:33Z",
+        "status": "Complete"
+      },
+      {
+        "type": "UNIT_MISMATCH",
+        "orderItemId": 120823,
+        "productId": 16179,
+        "category": "Tops & Tees",
+        "salesUnitId": 326045,
+        "warehouseUnitId": 326043,
+        "unitOffset": 2,
+        "timeGapSeconds": 0,
+        "orderedAt": "2026-11-03T17:12:27Z",
+        "status": "Cancelled"
+      },
+      {
+        "type": "UNIT_MISMATCH",
+        "orderItemId": 121775,
+        "productId": 15613,
+        "category": "Plus",
+        "salesUnitId": 328596,
+        "warehouseUnitId": 328594,
+        "unitOffset": 2,
+        "timeGapSeconds": 0,
+        "orderedAt": "2026-11-03T12:37:36Z",
+        "status": "Shipped"
+      },
+      {
+        "type": "UNIT_MISMATCH",
+        "orderItemId": 122937,
+        "productId": 9876,
+        "category": "Sleep & Lounge",
+        "salesUnitId": 331732,
+        "warehouseUnitId": 331730,
+        "unitOffset": 2,
+        "timeGapSeconds": 0,
+        "orderedAt": "2026-11-01T13:36:37Z",
+        "status": "Shipped"
+      },
+      {
+        "type": "UNIT_MISMATCH",
+        "orderItemId": 122938,
+        "productId": 6366,
+        "category": "Shorts",
+        "salesUnitId": 331734,
+        "warehouseUnitId": 331733,
+        "unitOffset": 1,
+        "timeGapSeconds": 0,
+        "orderedAt": "2026-11-04T15:58:06Z",
+        "status": "Shipped"
+      },
+      {
+        "type": "UNIT_MISMATCH",
+        "orderItemId": 125125,
+        "productId": 21343,
+        "category": "Jeans",
+        "salesUnitId": 337642,
+        "warehouseUnitId": 337640,
+        "unitOffset": 2,
+        "timeGapSeconds": 0,
+        "orderedAt": "2026-11-02T21:36:47Z",
+        "status": "Returned"
+      },
+      {
+        "type": "UNIT_MISMATCH",
+        "orderItemId": 130611,
+        "productId": 12648,
+        "category": "Intimates",
+        "salesUnitId": 352396,
+        "warehouseUnitId": 352395,
+        "unitOffset": 1,
+        "timeGapSeconds": 0,
+        "orderedAt": "2026-11-01T14:33:42Z",
+        "status": "Processing"
+      },
+      {
+        "type": "UNIT_MISMATCH",
+        "orderItemId": 133233,
+        "productId": 12602,
+        "category": "Intimates",
+        "salesUnitId": 359514,
+        "warehouseUnitId": 359513,
+        "unitOffset": 1,
+        "timeGapSeconds": 0,
+        "orderedAt": "2026-11-02T01:04:03Z",
+        "status": "Processing"
+      },
+      {
+        "type": "UNIT_MISMATCH",
+        "orderItemId": 136723,
+        "productId": 20276,
+        "category": "Suits & Sport Coats",
+        "salesUnitId": 368934,
+        "warehouseUnitId": 368931,
+        "unitOffset": 3,
+        "timeGapSeconds": 0,
+        "orderedAt": "2026-11-01T12:54:40Z",
+        "status": "Cancelled"
+      },
+      {
+        "type": "UNIT_MISMATCH",
+        "orderItemId": 137699,
+        "productId": 12695,
+        "category": "Intimates",
+        "salesUnitId": 371557,
+        "warehouseUnitId": 371555,
+        "unitOffset": 2,
+        "timeGapSeconds": 0,
+        "orderedAt": "2026-11-02T14:06:26Z",
+        "status": "Returned"
+      },
+      {
+        "type": "UNIT_MISMATCH",
+        "orderItemId": 138186,
+        "productId": 26388,
+        "category": "Underwear",
+        "salesUnitId": 372885,
+        "warehouseUnitId": 372884,
+        "unitOffset": 1,
+        "timeGapSeconds": 0,
+        "orderedAt": "2026-11-04T22:01:52Z",
+        "status": "Shipped"
+      },
+      {
+        "type": "UNIT_MISMATCH",
+        "orderItemId": 140061,
+        "productId": 639,
+        "category": "Tops & Tees",
+        "salesUnitId": 377926,
+        "warehouseUnitId": 377924,
+        "unitOffset": 2,
+        "timeGapSeconds": 0,
+        "orderedAt": "2026-11-02T10:43:30Z",
+        "status": "Processing"
+      },
+      {
+        "type": "UNIT_MISMATCH",
+        "orderItemId": 142440,
+        "productId": 13231,
+        "category": "Swim",
+        "salesUnitId": 384386,
+        "warehouseUnitId": 384384,
+        "unitOffset": 2,
+        "timeGapSeconds": 0,
+        "orderedAt": "2026-11-04T20:35:10Z",
+        "status": "Processing"
+      },
+      {
+        "type": "UNIT_MISMATCH",
+        "orderItemId": 143542,
+        "productId": 3600,
+        "category": "Dresses",
+        "salesUnitId": 387374,
+        "warehouseUnitId": 387372,
+        "unitOffset": 2,
+        "timeGapSeconds": 0,
+        "orderedAt": "2026-11-04T14:14:01Z",
+        "status": "Cancelled"
+      },
+      {
+        "type": "UNIT_MISMATCH",
+        "orderItemId": 144739,
+        "productId": 6059,
+        "category": "Leggings",
+        "salesUnitId": 390636,
+        "warehouseUnitId": 390635,
+        "unitOffset": 1,
+        "timeGapSeconds": 0,
+        "orderedAt": "2026-11-03T03:23:49Z",
+        "status": "Complete"
+      },
+      {
+        "type": "UNIT_MISMATCH",
+        "orderItemId": 145849,
+        "productId": 21499,
+        "category": "Jeans",
+        "salesUnitId": 393615,
+        "warehouseUnitId": 393614,
+        "unitOffset": 1,
+        "timeGapSeconds": 0,
+        "orderedAt": "2026-11-03T16:23:15Z",
+        "status": "Shipped"
+      },
+      {
+        "type": "UNIT_MISMATCH",
+        "orderItemId": 146551,
+        "productId": 17858,
+        "category": "Fashion Hoodies & Sweatshirts",
+        "salesUnitId": 395527,
+        "warehouseUnitId": 395525,
+        "unitOffset": 2,
+        "timeGapSeconds": 0,
+        "orderedAt": "2026-11-04T01:10:28Z",
+        "status": "Shipped"
+      },
+      {
+        "type": "UNIT_MISMATCH",
+        "orderItemId": 148171,
+        "productId": 24097,
+        "category": "Outerwear & Coats",
+        "salesUnitId": 399913,
+        "warehouseUnitId": 399910,
+        "unitOffset": 3,
+        "timeGapSeconds": 0,
+        "orderedAt": "2026-11-04T20:47:18Z",
+        "status": "Shipped"
+      },
+      {
+        "type": "UNIT_MISMATCH",
+        "orderItemId": 148330,
+        "productId": 20752,
+        "category": "Jeans",
+        "salesUnitId": 400337,
+        "warehouseUnitId": 400336,
+        "unitOffset": 1,
+        "timeGapSeconds": 0,
+        "orderedAt": "2026-11-04T22:18:25Z",
+        "status": "Processing"
+      },
+      {
+        "type": "UNIT_MISMATCH",
+        "orderItemId": 149802,
+        "productId": 25911,
+        "category": "Underwear",
+        "salesUnitId": 404348,
+        "warehouseUnitId": 404345,
+        "unitOffset": 3,
+        "timeGapSeconds": 0,
+        "orderedAt": "2026-11-03T13:46:41Z",
+        "status": "Cancelled"
+      },
+      {
+        "type": "UNIT_MISMATCH",
+        "orderItemId": 150082,
+        "productId": 7763,
+        "category": "Blazers & Jackets",
+        "salesUnitId": 405120,
+        "warehouseUnitId": 405118,
+        "unitOffset": 2,
+        "timeGapSeconds": 0,
+        "orderedAt": "2026-11-02T22:39:08Z",
+        "status": "Processing"
+      },
+      {
+        "type": "UNIT_MISMATCH",
+        "orderItemId": 158329,
+        "productId": 11980,
+        "category": "Intimates",
+        "salesUnitId": 427326,
+        "warehouseUnitId": 427324,
+        "unitOffset": 2,
+        "timeGapSeconds": 0,
+        "orderedAt": "2026-11-01T22:14:48Z",
+        "status": "Processing"
+      },
+      {
+        "type": "UNIT_MISMATCH",
+        "orderItemId": 159017,
+        "productId": 14188,
+        "category": "Accessories",
+        "salesUnitId": 429198,
+        "warehouseUnitId": 429197,
+        "unitOffset": 1,
+        "timeGapSeconds": 0,
+        "orderedAt": "2026-11-04T08:24:32Z",
+        "status": "Complete"
+      },
+      {
+        "type": "UNIT_MISMATCH",
+        "orderItemId": 159018,
+        "productId": 9811,
+        "category": "Sleep & Lounge",
+        "salesUnitId": 429200,
+        "warehouseUnitId": 429199,
+        "unitOffset": 1,
+        "timeGapSeconds": 0,
+        "orderedAt": "2026-11-02T10:53:51Z",
+        "status": "Complete"
+      },
+      {
+        "type": "UNIT_MISMATCH",
+        "orderItemId": 159655,
+        "productId": 9586,
+        "category": "Sleep & Lounge",
+        "salesUnitId": 430927,
+        "warehouseUnitId": 430924,
+        "unitOffset": 3,
+        "timeGapSeconds": 0,
+        "orderedAt": "2026-11-04T14:17:23Z",
+        "status": "Cancelled"
+      },
+      {
+        "type": "UNIT_MISMATCH",
+        "orderItemId": 160115,
+        "productId": 22665,
+        "category": "Pants",
+        "salesUnitId": 432145,
+        "warehouseUnitId": 432142,
+        "unitOffset": 3,
+        "timeGapSeconds": 0,
+        "orderedAt": "2026-11-03T11:37:50Z",
+        "status": "Returned"
+      },
+      {
+        "type": "UNIT_MISMATCH",
+        "orderItemId": 162111,
+        "productId": 9523,
+        "category": "Sleep & Lounge",
+        "salesUnitId": 437528,
+        "warehouseUnitId": 437527,
+        "unitOffset": 1,
+        "timeGapSeconds": 0,
+        "orderedAt": "2026-11-04T16:49:22Z",
+        "status": "Complete"
+      },
+      {
+        "type": "UNIT_MISMATCH",
+        "orderItemId": 164040,
+        "productId": 14157,
+        "category": "Accessories",
+        "salesUnitId": 442724,
+        "warehouseUnitId": 442723,
+        "unitOffset": 1,
+        "timeGapSeconds": 0,
+        "orderedAt": "2026-11-02T10:05:18Z",
+        "status": "Complete"
+      },
+      {
+        "type": "UNIT_MISMATCH",
+        "orderItemId": 165618,
+        "productId": 21998,
+        "category": "Pants",
+        "salesUnitId": 447017,
+        "warehouseUnitId": 447016,
+        "unitOffset": 1,
+        "timeGapSeconds": 0,
+        "orderedAt": "2026-11-02T02:53:38Z",
+        "status": "Processing"
+      },
+      {
+        "type": "UNIT_MISMATCH",
+        "orderItemId": 170082,
+        "productId": 11377,
+        "category": "Intimates",
+        "salesUnitId": 459031,
+        "warehouseUnitId": 459028,
+        "unitOffset": 3,
+        "timeGapSeconds": 0,
+        "orderedAt": "2026-11-02T19:34:32Z",
+        "status": "Processing"
+      },
+      {
+        "type": "UNIT_MISMATCH",
+        "orderItemId": 172922,
+        "productId": 324,
+        "category": "Tops & Tees",
+        "salesUnitId": 466650,
+        "warehouseUnitId": 466647,
+        "unitOffset": 3,
+        "timeGapSeconds": 0,
+        "orderedAt": "2026-11-03T11:45:43Z",
+        "status": "Processing"
+      },
+      {
+        "type": "UNIT_MISMATCH",
+        "orderItemId": 173131,
+        "productId": 5906,
+        "category": "Leggings",
+        "salesUnitId": 467208,
+        "warehouseUnitId": 467206,
+        "unitOffset": 2,
+        "timeGapSeconds": 0,
+        "orderedAt": "2026-11-04T18:53:29Z",
+        "status": "Cancelled"
+      },
+      {
+        "type": "UNIT_MISMATCH",
+        "orderItemId": 177967,
+        "productId": 16194,
+        "category": "Tops & Tees",
+        "salesUnitId": 480224,
+        "warehouseUnitId": 480221,
+        "unitOffset": 3,
+        "timeGapSeconds": 0,
+        "orderedAt": "2026-11-02T12:15:25Z",
+        "status": "Cancelled"
+      },
+      {
+        "type": "UNIT_MISMATCH",
+        "orderItemId": 178620,
+        "productId": 7233,
+        "category": "Skirts",
+        "salesUnitId": 481970,
+        "warehouseUnitId": 481967,
+        "unitOffset": 3,
+        "timeGapSeconds": 0,
+        "orderedAt": "2026-11-03T00:46:14Z",
+        "status": "Returned"
+      },
+      {
+        "type": "UNIT_MISMATCH",
+        "orderItemId": 178633,
+        "productId": 19522,
+        "category": "Sweaters",
+        "salesUnitId": 482003,
+        "warehouseUnitId": 482001,
+        "unitOffset": 2,
+        "timeGapSeconds": 0,
+        "orderedAt": "2026-11-04T20:43:20Z",
+        "status": "Processing"
+      },
+      {
+        "type": "UNIT_MISMATCH",
+        "orderItemId": 179464,
+        "productId": 9764,
+        "category": "Sleep & Lounge",
+        "salesUnitId": 484231,
+        "warehouseUnitId": 484229,
+        "unitOffset": 2,
+        "timeGapSeconds": 0,
+        "orderedAt": "2026-11-02T01:02:29Z",
+        "status": "Shipped"
+      },
+      {
+        "type": "UNIT_MISMATCH",
+        "orderItemId": 179511,
+        "productId": 8643,
+        "category": "Outerwear & Coats",
+        "salesUnitId": 484360,
+        "warehouseUnitId": 484358,
+        "unitOffset": 2,
+        "timeGapSeconds": 0,
+        "orderedAt": "2026-11-04T12:41:39Z",
+        "status": "Shipped"
+      },
+      {
+        "type": "UNIT_MISMATCH",
+        "orderItemId": 179763,
+        "productId": 6125,
+        "category": "Leggings",
+        "salesUnitId": 485021,
+        "warehouseUnitId": 485020,
+        "unitOffset": 1,
+        "timeGapSeconds": 0,
+        "orderedAt": "2026-11-02T03:59:48Z",
+        "status": "Cancelled"
+      },
+      {
+        "type": "UNIT_MISMATCH",
+        "orderItemId": 180356,
+        "productId": 1252,
+        "category": "Sweaters",
+        "salesUnitId": 486642,
+        "warehouseUnitId": 486640,
+        "unitOffset": 2,
+        "timeGapSeconds": 0,
+        "orderedAt": "2026-11-02T21:46:16Z",
+        "status": "Processing"
+      },
+      {
+        "type": "UNIT_MISMATCH",
+        "orderItemId": 181528,
+        "productId": 21721,
+        "category": "Pants",
+        "salesUnitId": 489808,
+        "warehouseUnitId": 489806,
+        "unitOffset": 2,
+        "timeGapSeconds": 0,
+        "orderedAt": "2026-11-01T13:54:56Z",
+        "status": "Shipped"
+      }
+    ],
+    "bundleSha256": "2123b23c0210bd67ad6c14140fbfb88f4c33c8d92bb633abbe7508186331d018"
+  },
+  "plantedErrorCheck": {
+    "passed": true,
+    "rows": [
+      {
+        "key": "SALES_ONLY",
+        "label": "In sales, missing from warehouse (3 deleted units, 2 times moved 2 hours)",
+        "expected": [
+          5423,
+          20728,
+          51546,
+          120823,
+          140061
+        ],
+        "found": [
+          5423,
+          20728,
+          51546,
+          120823,
+          140061
+        ]
+      },
+      {
+        "key": "WAREHOUSE_ONLY",
+        "label": "In warehouse, missing from sales (2 deleted lines, 2 times moved 2 hours)",
+        "expected": [
+          25080,
+          55879,
+          235080,
+          377924
+        ],
+        "found": [
+          25080,
+          55879,
+          235080,
+          377924
+        ]
+      },
+      {
+        "key": "AMBIGUOUS",
+        "label": "Sale entered twice",
+        "expected": [
+          29856,
+          181529
+        ],
+        "found": [
+          29856,
+          181529
+        ]
+      },
+      {
+        "key": "SAME_UNIT",
+        "label": "Unit number corrected, should match on Rule 1",
+        "expected": [
+          66763
+        ],
+        "found": [
+          66763
+        ]
+      },
+      {
+        "key": "STILL_MATCHED_IN_WINDOW",
+        "label": "Time moved 2 minutes, should still match",
+        "expected": [
+          75672
+        ],
+        "found": [
+          75672
+        ]
+      }
+    ]
+  },
+  "plantedValidation": {
+    "salesRows": 128,
+    "warehouseRows": 126,
+    "matchedSameUnit": 1,
+    "matchedDifferentUnit": 120,
+    "salesOnly": 5,
+    "warehouseOnly": 4,
+    "ambiguousSales": 2,
+    "ambiguousWarehouseUnits": 1
+  }
+}
